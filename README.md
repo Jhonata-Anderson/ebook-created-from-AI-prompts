@@ -57,7 +57,7 @@ Gemini：
       width=80 
       src="https://avatars.githubusercontent.com/u/168501597?v=4"
     />
-    <p>&nbsp&nbsp&nbspFelipe Aguiar<br>
+    <p>&nbsp&nbsp&nbspJhonata Anderson<br>
     &nbsp&nbsp&nbsp
     <a href="https://github.com/Jhonata-Anderson">
     GitHub</a>&nbsp;|&nbsp;
